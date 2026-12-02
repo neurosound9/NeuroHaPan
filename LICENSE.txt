@@ -1,0 +1,13 @@
+Neuro plugins - free binary release
+Copyright (c) 2026 neurosound9
+
+Permission is granted to use this software free of charge for personal and
+professional audio work, and to share the unmodified download with others.
+You may not sell it, charge for it, modify or reverse engineer it, or repackage
+it as part of a paid product.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS
+NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE. ALWAYS KEEP A BACKUP OF YOUR
+PROJECTS.
+
+Built with JUCE (https://juce.com) and the VST3 SDK (MIT license, Steinberg).
