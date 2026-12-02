@@ -1,5 +1,6 @@
-# NeuroHaPan
 
+# NeuroHaPan
+<img width="861" height="702" alt="NeuroHaPan-screenshot" src="https://github.com/user-attachments/assets/d67e3314-0c0d-4c75-bab3-01e02a4be721" />
 An auto-pan that moves sound around the listener instead of just left and right (VST3, Windows 64-bit). The sound circles around you, coming closer and moving away. Moving away follows a physical level drop: 1 m = 0 dB, 2 m = -6 dB, 4 m = -12 dB, 8 m = -18 dB (up to 25 m), with optional air absorption and Doppler. Part of the Neuro plugin suite. Free, non-commercial.
 
 ## How it works
