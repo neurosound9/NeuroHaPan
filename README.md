@@ -31,9 +31,6 @@ The left display is a top-down view with the listener at the top and distance go
 
 Inputs: stereo or mono (a mono track becomes a stereo output). No latency, except for Doppler, whose effect is the delay.
 
-## Download
-Get the latest build from the [Releases](../../releases) page. Unzip it and copy `NeuroHaPan.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 - Windows 64-bit, VST3
 - Native AAX for Pro Tools is planned (needs Avid developer signing)
